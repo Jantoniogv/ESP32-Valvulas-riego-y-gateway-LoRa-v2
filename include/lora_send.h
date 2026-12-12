@@ -21,7 +21,7 @@ inline void send_lora_packet(lora_packet &packet)
 
     if (packet.header.cmd_type == CMD_SET_OUTPUTS)
     {
-        payload_size = sizeof(lora_command_payload);
+        payload_size = sizeof(lora_command_pozo_payload);
     }
     else if (packet.header.cmd_type == CMD_GET_STATUS)
     {

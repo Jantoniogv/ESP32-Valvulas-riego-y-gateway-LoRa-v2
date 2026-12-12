@@ -36,7 +36,7 @@ struct __attribute__((packed)) lora_header
 uint8_t size_lora_header_no_crc = sizeof(lora_header) - sizeof(uint16_t);
 
 // Payload de comando para actuadores (Total: 2 bytes)
-struct __attribute__((packed)) lora_command_payload
+struct __attribute__((packed)) lora_command_pozo_payload
 {
     // Bitmask de actuadores: Bit 0 = Motor | Bit 1 = EV Galo | Bit 2 = EV Huerto | Bit 3 = EV Casa | Bit 4 = Fan
     uint8_t device_mask;
@@ -44,7 +44,7 @@ struct __attribute__((packed)) lora_command_payload
 };
 
 // Payload de respuesta de estados y telemetría del nodo pozo (Total: 4 bytes)
-struct __attribute__((packed)) lora_status_payload_pozo
+struct __attribute__((packed)) lora_status_pozo_payload
 {
     uint8_t current_state_mask; // Bitmask del estado real actual de los relés
     uint16_t current_motor_a;   // Lectura RMS del sensor de corriente en A
@@ -62,7 +62,6 @@ struct __attribute__((packed)) lora_deposito_payload
 {
     uint8_t level;       // Nivel de agua Depósito Galo Bajo (%)
     uint16_t battery_mv; // Tensión de batería en milivoltios (V)
-    int8_t rssi;         // Potencia de señal LoRa recibida (dBm)
 };
 
 // Trama unificada para recepción y transmisión por radio
@@ -71,8 +70,8 @@ struct __attribute__((packed)) lora_packet
     lora_header header;
     union
     {
-        lora_command_payload command;
-        lora_status_payload_pozo status;
+        lora_command_pozo_payload command;
+        lora_status_pozo_payload status;
         lora_status_payload_abono abono;
         lora_deposito_payload deposito_galo_bajo;
         lora_deposito_payload deposito_huerto;
