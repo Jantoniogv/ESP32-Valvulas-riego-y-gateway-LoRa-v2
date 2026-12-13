@@ -109,7 +109,6 @@ void process_lora_binary_packet(uint8_t *buffer, size_t len, int rssi)
 
         // Log de depuración para indicar que se recibieron los niveles del nodo depósito galo bajo
         write_log("LoRa RX Depósito -> Galo: " + String(deposito_galo_bajo_state.level) +
-                  "% | Huerto: " + String(deposito_huerto_state.level) +
                   "% | RSSI: " + String(rssi) + " dBm");
 
         // Publicar niveles de depósito actualizados en Home Assistant
@@ -125,8 +124,7 @@ void process_lora_binary_packet(uint8_t *buffer, size_t len, int rssi)
         deposito_huerto_state.rssi = (int8_t)rssi;
 
         // Log de depuración para indicar que se recibieron los niveles del nodo depósito huerto
-        write_log("LoRa RX Depósito -> Galo: " + String(deposito_galo_bajo_state.level) +
-                  "% | Huerto: " + String(deposito_huerto_state.level) +
+        write_log("LoRa RX Depósito -> Huerto: " + String(deposito_huerto_state.level) +
                   "% | RSSI: " + String(rssi) + " dBm");
 
         // Publicar niveles de depósito actualizados en Home Assistant

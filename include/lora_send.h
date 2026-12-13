@@ -21,10 +21,12 @@ inline void send_lora_packet(lora_packet &packet)
 
     if (packet.header.cmd_type == CMD_SET_OUTPUTS)
     {
+        // Establece el tamaño del payload igual a la estructura que almacena el comando hacia el nodo
         payload_size = sizeof(lora_command_pozo_payload);
     }
     else if (packet.header.cmd_type == CMD_GET_STATUS)
     {
+        // En caso de que la peticion sea de enviar el estado, el payload es cero
         payload_size = 0;
     }
 

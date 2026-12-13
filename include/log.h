@@ -16,7 +16,7 @@ void write_log(String data)
 
     if (_log.length() < 2000)
     {
-        line = (String)log_write_counter + " - " + (String)millis() + "ms - " + data + "\n";
+        line = (String)log_write_counter + " - " + (String)millis() + " ms - " + data + "\n";
         _log.concat(line);
     }
     else
