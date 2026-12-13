@@ -102,14 +102,14 @@
 #define MQTT_TOPIC_DISCOVERY_RIEGO_BOMBA_ABONO "homeassistant/switch/galo_bajo_abono/bomba_abono/config"
 
 // Tópicos MQTT para auto-descubrimiento de Home Assistant de los sensores del nodo depósito galo bajo
-#define MQTT_TOPIC_DISCOVERY_DEP_GALO_BAJO "homeassistant/sensor/galo_bajo_deposito/galo_bajo/config"
-#define MQTT_TOPIC_DISCOVERY_DEP_GALO_BAJO_VOLTAGE "homeassistant/sensor/galo_bajo_deposito/galo_bajo/voltaje/config"
-#define MQTT_TOPIC_DISCOVERY_DEP_GALO_BAJO_RSSI "homeassistant/sensor/galo_bajo_deposito/galo_bajo/rssi/config"
+#define MQTT_TOPIC_DISCOVERY_DEP_GALO_BAJO "homeassistant/sensor/galo_bajo_deposito/nivel/config"
+#define MQTT_TOPIC_DISCOVERY_DEP_GALO_BAJO_VOLTAGE "homeassistant/sensor/galo_bajo_depositovoltaje/config"
+#define MQTT_TOPIC_DISCOVERY_DEP_GALO_BAJO_RSSI "homeassistant/sensor/galo_bajo_deposito/rssi/config"
 
 // Tópicos MQTT para auto-descubrimiento de Home Assistant de los sensores del nodo depósito huerto
-#define MQTT_TOPIC_DISCOVERY_DEP_HUERTO "homeassistant/sensor/galo_bajo_deposito/huerto/config"
-#define MQTT_TOPIC_DISCOVERY_DEP_HUERTO_VOLTAGE "homeassistant/sensor/galo_bajo_deposito/huerto/voltaje/config"
-#define MQTT_TOPIC_DISCOVERY_DEP_HUERTO_RSSI "homeassistant/sensor/galo_bajo_deposito/huerto/rssi/config"
+#define MQTT_TOPIC_DISCOVERY_DEP_HUERTO "homeassistant/sensor/huerto_deposito/nivel/config"
+#define MQTT_TOPIC_DISCOVERY_DEP_HUERTO_VOLTAGE "homeassistant/sensor/huerto_deposito/voltaje/config"
+#define MQTT_TOPIC_DISCOVERY_DEP_HUERTO_RSSI "homeassistant/sensor/huerto_deposito/rssi/config"
 
 // ***** Payloads de auto-descubrimiento JSON para Home Assistant ***** //
 
